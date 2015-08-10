@@ -1,2 +1,2 @@
-# FieldsHelper
+## FieldsHelper
 FieldsHelper is a static class providing methods that help accessing Sitecore field values. It reduces developing time in, for example, checking if field exists and prevents from errors if there is no such field.

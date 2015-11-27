@@ -7,3 +7,4 @@
   - [[Getting reference fields]]
   - [[Getting numbers]]
   - [[Getting images]]
+- [[PublishingHelper]]
